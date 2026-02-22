@@ -12,7 +12,7 @@ const GithubIcon = ({ size = 16, style, strokeWidth = 1.5 }) => (
 
 export const GITHUB_CONFIG = {
   owner: 'Furechi',           // ← GitHubユーザー名
-  repo: 'furechi-artcraft-dev',                  // ← リポジトリ名（空の場合はサンプルデータで表示）
+  repo: 'Furechi-portfolio',                  // ← リポジトリ名（空の場合はサンプルデータで表示）
   author: 'Furechi',          // ← コミット者でフィルタ（空文字で全員分）
   token: '',                 // ← プライベートリポの場合のみ必要
   maxPages: 10,              // ← 最大取得ページ数（1ページ=100件, 10で最大1000件）
